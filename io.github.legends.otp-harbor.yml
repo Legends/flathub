@@ -132,7 +132,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/Legends/otp-harbor.git
-        tag: v3.0.15
-        commit: c3dad86912ca3f7c69e26999b6b107714d1b525d
+        tag: v3.0.17
+        commit: 6fc5ea5784f763181e38176f8a167d8788059f35
         disable-submodules: true
       - nuget-sources.json
